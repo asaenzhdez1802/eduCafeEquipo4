@@ -16,7 +16,7 @@ namespace eduCafeEquipo4
         //constructor
         public Conexion()
         {
-            Cadena = "Server=127.0.0.1; Database=edu_cafe; Uid=root; Pwd=; Port=3306;";
+            Cadena = "Server=HOST_REMOTO; Database=u845581198_edu_cafe; Uid=u845581198_equipo4; Pwd=Indiana1829; Port=3306;";
         }
 
         //metodo para conectar a la base de datos

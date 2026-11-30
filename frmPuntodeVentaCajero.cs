@@ -10,6 +10,7 @@ namespace eduCafeEquipo4
 {
     public partial class frmPuntodeVentaCajero : Form
     {
+
         private bool cargandoCategorias = false;
         private bool actualizandoImportes = false;
 
@@ -45,6 +46,7 @@ namespace eduCafeEquipo4
         {
             InitializeComponent();
             ConectarEventos();
+
         }
 
         private void ConectarEventos()
