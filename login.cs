@@ -359,5 +359,10 @@ namespace eduCafeEquipo4
             txtContrasena.UseSystemPasswordChar =
                 !chkMostrarContrasena.Checked;
         }
+
+        private void lblBienvenido_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

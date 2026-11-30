@@ -104,6 +104,7 @@
             this.lblBienvenido.TabIndex = 1;
             this.lblBienvenido.Text = "Bienvenido";
             this.lblBienvenido.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblBienvenido.Click += new System.EventHandler(this.lblBienvenido_Click);
             // 
             // lblSubtitulo
             // 
